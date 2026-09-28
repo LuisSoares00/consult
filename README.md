@@ -1,2 +1,2 @@
 # consult
-Virtual 3D modeling of a psychological practice in Unity.
+Virtual 3D environment of a psychological practice developed in Unity as an interdisciplinary academic project.
